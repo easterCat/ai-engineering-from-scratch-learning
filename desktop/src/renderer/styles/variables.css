@@ -1,0 +1,127 @@
+/* 设计系统 - 玻璃拟态变量 */
+
+:root {
+  /* 低饱和柔色护眼色板 */
+  --color-primary: #6b8aed;
+  --color-primary-light: #8ba3f2;
+  --color-primary-dark: #5a78d4;
+  --color-primary-ghost: rgba(107, 138, 237, 0.08);
+  
+  --color-secondary: #a78bfa;
+  --color-accent: #67d4a5;
+  --color-warning: #f0b86e;
+  --color-error: #e87c7c;
+  
+  /* 中性色 - 柔和不刺眼 */
+  --gray-50: #fafbfc;
+  --gray-100: #f5f6f8;
+  --gray-200: #ebedf0;
+  --gray-300: #d8dbe0;
+  --gray-400: #b0b5be;
+  --gray-500: #8b919a;
+  --gray-600: #6b717a;
+  --gray-700: #4a5058;
+  --gray-800: #2d3136;
+  --gray-900: #1a1d21;
+  
+  /* 主题变量 - 亮色 */
+  --bg-base: #f0f2f5;
+  --bg-surface: rgba(255, 255, 255, 0.72);
+  --bg-elevated: rgba(255, 255, 255, 0.85);
+  --bg-doc: #ffffff;
+  
+  --text-primary: #1a1d21;
+  --text-secondary: #4a5058;
+  --text-tertiary: #8b919a;
+  --text-inverse: #ffffff;
+  
+  --border-subtle: rgba(0, 0, 0, 0.06);
+  --border-default: rgba(0, 0, 0, 0.1);
+  --border-strong: rgba(0, 0, 0, 0.15);
+  
+  /* 玻璃拟态参数 */
+  --glass-blur: 16px;
+  --glass-blur-strong: 24px;
+  --glass-bg: rgba(255, 255, 255, 0.6);
+  --glass-bg-strong: rgba(255, 255, 255, 0.75);
+  --glass-border: rgba(255, 255, 255, 0.3);
+  --glass-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+  --glass-shadow-hover: 0 8px 32px rgba(0, 0, 0, 0.1);
+  
+  /* 阴影 - 柔和不刺眼 */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.12);
+  
+  /* 圆角 */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+  
+  /* 间距 */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  
+  /* 字体 */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+  
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  
+  /* 过渡 */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 350ms cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* 布局 */
+  --sidebar-width: 280px;
+  --titlebar-height: 40px;
+  --runner-width: 400px;
+}
+
+/* 暗色主题 */
+[data-theme="dark"] {
+  --bg-base: #0f1114;
+  --bg-surface: rgba(30, 33, 38, 0.72);
+  --bg-elevated: rgba(40, 44, 50, 0.85);
+  --bg-doc: #1a1d21;
+  
+  --text-primary: #f0f2f5;
+  --text-secondary: #b0b5be;
+  --text-tertiary: #6b717a;
+  --text-inverse: #1a1d21;
+  
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-default: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.15);
+  
+  --glass-bg: rgba(30, 33, 38, 0.6);
+  --glass-bg-strong: rgba(40, 44, 50, 0.75);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-shadow: 0 4px 24px rgba(0, 0, 0, 0.2);
+  --glass-shadow-hover: 0 8px 32px rgba(0, 0, 0, 0.3);
+  
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.15);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.25);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.3);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.35);
+}

@@ -152,6 +152,36 @@ ls phases/03-deep-learning-core/05-loss-functions/outputs/
 ░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒
 ```
 
+## Desktop app & Chinese translation
+
+A companion **Electron desktop app** gives you the full curriculum in a native reader — sidebar
+navigation, lesson content, code blocks, and a built-in terminal. No browser, no internet required.
+
+```bash
+cd desktop
+npm install
+npm start
+```
+
+<p align="center">
+  <img src="assets/desktop.png" alt="Desktop app screenshot — sidebar, lesson content, code editor" width="90%">
+</p>
+
+**Chinese translation (中文翻译).** Every lesson also ships a `docs/cn.md` alongside the English
+`docs/en.md`. The `phases_cn/` directory mirrors the full curriculum structure. Desktop users
+can switch languages from the sidebar. The translation effort covers all 20 phases and 485 lessons —
+the same rigor, in Chinese.
+
+```
+phases/01-math-foundations/01-linear-algebra-intuition/docs/
+├── en.md   ← English lesson
+└── cn.md   ← 中文课程
+```
+
+```
+░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒░░░▒▒▒
+```
+
 ## Every lesson ships something
 
 Other curricula end with *"congratulations, you learned X."* Each lesson here ends with a

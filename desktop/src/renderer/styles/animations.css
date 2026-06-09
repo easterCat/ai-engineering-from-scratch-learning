@@ -1,0 +1,134 @@
+/* 动画效果 */
+
+/* 淡入动画 */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 缩放动画 */
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* 应用动画到元素 */
+.animate-fade-in {
+  animation: fadeIn var(--transition-normal) ease-out;
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp var(--transition-normal) ease-out;
+}
+
+.animate-scale-in {
+  animation: scaleIn var(--transition-normal) ease-out;
+}
+
+/* 侧边栏项进入动画 */
+.lesson-item {
+  animation: fadeInLeft var(--transition-fast) ease-out;
+  animation-fill-mode: both;
+}
+
+.lesson-item:nth-child(1) { animation-delay: 0ms; }
+.lesson-item:nth-child(2) { animation-delay: 30ms; }
+.lesson-item:nth-child(3) { animation-delay: 60ms; }
+.lesson-item:nth-child(4) { animation-delay: 90ms; }
+.lesson-item:nth-child(5) { animation-delay: 120ms; }
+.lesson-item:nth-child(6) { animation-delay: 150ms; }
+.lesson-item:nth-child(7) { animation-delay: 180ms; }
+.lesson-item:nth-child(8) { animation-delay: 210ms; }
+.lesson-item:nth-child(9) { animation-delay: 240ms; }
+.lesson-item:nth-child(10) { animation-delay: 270ms; }
+
+/* 内容进入动画 */
+.doc-body > * {
+  animation: fadeInUp var(--transition-normal) ease-out;
+  animation-fill-mode: both;
+}
+
+.doc-body > h1 { animation-delay: 0ms; }
+.doc-body > h2 { animation-delay: 50ms; }
+.doc-body > p { animation-delay: 100ms; }
+.doc-body > ul, 
+.doc-body > ol { animation-delay: 150ms; }
+.doc-body > blockquote { animation-delay: 200ms; }
+.doc-body > pre { animation-delay: 250ms; }
+
+/* 微光边框效果 */
+.glass-panel {
+  position: relative;
+}
+
+.glass-panel::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.05),
+    transparent
+  );
+  transition: left 0.5s ease;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.glass-panel:hover::before {
+  left: 100%;
+}
+
+/* 减少动画偏好 */
+@media (prefers-reduced-motion: reduce) {
+  .lesson-item,
+  .doc-body > *,
+  .glass-panel::before {
+    animation: none !important;
+    transition: none !important;
+  }
+  
+  .lesson-item,
+  .doc-body > * {
+    opacity: 1;
+    transform: none;
+  }
+}

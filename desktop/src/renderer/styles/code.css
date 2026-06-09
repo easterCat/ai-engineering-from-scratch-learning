@@ -1,0 +1,91 @@
+/* 代码块样式 */
+
+.code-block-wrapper {
+  position: relative;
+  margin: var(--space-4) 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: #1e1e2e;
+  box-shadow: var(--shadow-md);
+}
+
+.code-block-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-2) var(--space-4);
+  background: rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.code-block-lang {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: rgba(255, 255, 255, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.code-block-actions {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.code-block-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-2);
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-xs);
+  color: rgba(255, 255, 255, 0.6);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.code-block-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.9);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.code-block-btn.copied {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: white;
+}
+
+.code-block-btn svg {
+  width: 12px;
+  height: 12px;
+}
+
+.code-block-content {
+  overflow-x: auto;
+  padding: var(--space-4);
+}
+
+.code-block-content pre {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: #e2e8f0;
+  tab-size: 2;
+}
+
+.code-block-content code {
+  font-family: inherit;
+}
+
+/* 亮色主题下的代码块保持暗色 */
+[data-theme="light"] .code-block-wrapper {
+  background: #1e1e2e;
+}
+
+[data-theme="dark"] .code-block-wrapper {
+  background: #0d1117;
+}
